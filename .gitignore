@@ -1,0 +1,23 @@
+# Java build artifacts
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE directories
+*.iml
+.idea/
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Build directories
+bin/
+out/
+target/
+
+# Mac/Linux/Windows
+.DS_Store
+Thumbs.db
